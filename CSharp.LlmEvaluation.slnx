@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/CSharp.LlmEvaluation.Cases/CSharp.LlmEvaluation.Cases.csproj" Id="5498c6ce-fb09-4769-9bef-63d403794042" />
+  <Project Path="src/CSharp.LlmEvaluation.Runner/CSharp.LlmEvaluation.Runner.csproj" Id="499f888e-7835-423e-aa97-9680b8c0ad37" />
+  <Project Path="tests/CSharp.LlmEvaluation.Tests/CSharp.LlmEvaluation.Tests.csproj" Id="a518d7e7-9e59-431e-b35b-de487df05652" />
+</Solution>
